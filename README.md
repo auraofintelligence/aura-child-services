@@ -6,6 +6,10 @@ Website: https://auraofintelligence.github.io/aura-child-services/
 
 Repository: https://github.com/auraofintelligence/aura-child-services
 
+## Current visual scope
+
+The 30 October 2026 revision removed the earlier sample demonstrations and retains the basic Aura geometry only. The site remains a source-linked reading and learning proposal, not an operating clinical, educational accreditation or participant-record service. [Aura Matrix Studio](https://auraofintelligence.github.io/aura-matrix-studio/) and [Aura Genesis Observer Studio](https://auraofintelligence.github.io/aura-genesis-observer-studio/) are separate developing browser workbenches; their implementation does not change the original source edition or establish the outcomes proposed here.
+
 ## What is included
 
 Fifteen public pages plus a custom noindex 404: a welcoming homepage, ten substantive grouped chapters, the complete source register, related projects, exact licence text and a searchable sitemap. All 329 top-level paragraphs, both tables and all 19 distinct original external source URLs from the supplied DOCX are covered in the readable HTML. Blank source paragraphs do not produce empty visible content. The original DOCX remains unchanged in `documents/`, with its SHA-256 and byte length in `content/documents.json` and `documents/SHA256SUMS`.
